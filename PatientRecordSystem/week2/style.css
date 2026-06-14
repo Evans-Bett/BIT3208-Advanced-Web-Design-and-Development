@@ -1,0 +1,31 @@
+body {
+    background-color: #3286a0;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.form-container {
+    background: rgb(52, 35, 90);
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px;
+}
+
+button {
+    background: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 95%;
+}

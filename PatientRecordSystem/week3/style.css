@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #6d22a0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Title */
+h2 {
+    text-align: center;
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+/* Form Styling */
+form {
+    background-color: white;
+    width: 350px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+/* Input Fields */
+input {
+    width: 95%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+/* Patient List Title */
+h3 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Table Styling */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+/* Table Headers */
+th {
+    background-color: #2c3e50;
+    color: white;
+    padding: 12px;
+}
+
+/* Table Data */
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table Borders */
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+/* Hover Effect */
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Horizontal Line */
+hr {
+    width: 80%;
+    margin-top: 30px;
+}
